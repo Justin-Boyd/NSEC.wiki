@@ -26,17 +26,17 @@
 
 a
 
-A.
+A. Identifying and mitigating intrusion attempts.
 
-B.
+B. Designing network infrastructure.
 
-C.
+C. Managing network access points.
 
-D. 
+D. Scheduling network security updats.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  A
   </pre>
 </details>
 
@@ -44,7 +44,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  False - 
   </pre>
 </details>
 
@@ -154,17 +154,17 @@ a
 
 a
 
-A.
+A. Packet Comments
 
-B.
+B. Capture Filters
 
-C.
+C. Custom Columns
 
-D. 
+D. Advanced Filtering
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
@@ -172,7 +172,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  False - 
   </pre>
 </details>
 
@@ -208,17 +208,17 @@ a
 
 a
 
-A.
+A. In-depth packet analysis.
 
-B.
+B. Automating file extraction.
 
-C.
+C. Capturing network traffic.
 
-D. 
+D. Identifying network vulnerabilities
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
@@ -226,7 +226,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
@@ -300,33 +300,33 @@ a
 
 a
 
-A.
+A. High-resource demanding.
 
-B.
+B. Requires a graphical interface.
 
-C.
+C. Lightweight and provides capture filters.
 
-D. 
+D. Can be integrated with Wireshark.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
 a
 
-A.
+A. Creates structured logs from the data.
 
-B.
+B. Only performs real-time analysis.
 
-C.
+C. Converts data to binary format.
 
-D. 
+D. Discards data after initial analysis.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  A
   </pre>
 </details>
 
@@ -334,7 +334,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
