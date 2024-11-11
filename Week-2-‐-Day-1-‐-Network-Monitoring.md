@@ -28,17 +28,17 @@
 
 a
 
-A.
+A. Enhancing network complexity.
 
-B.
+B. Maximizing network downtime.
 
-C.
+C. Maintaining network reliability.
 
-D. 
+D. Ignoring network performance.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
@@ -46,7 +46,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  False - 
   </pre>
 </details>
 
@@ -90,17 +90,17 @@ a
 
 a
 
-A.
+A. Enhancing SNMP message delivery.
 
-B.
+B. Monitoring SNMP network performance.
 
-C.
+C. Unauthorized interception and analysis of SNMP traffic.
 
-D. 
+D. Managing SNMP user access.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
@@ -108,7 +108,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
@@ -142,17 +142,17 @@ a
 
 a
 
-A.
+A. To collect and analyze user login data.
 
-B.
+B. To monitor network performance  and optimize resource allocation.
 
-C.
+C. To track the number of physical devices in a network.
 
-D. 
+D. To encrypt network traffic for security purposes.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
@@ -160,7 +160,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
@@ -214,17 +214,17 @@ a
 
 a
 
-A.
+A. Improved network security.
 
-B.
+B. Faster data transmission.
 
-C.
+C. Reduced data storage requirements.
 
-D. 
+D. Enhanced hardware compatibility.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  A
   </pre>
 </details>
 
@@ -232,7 +232,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  False - 
   </pre>
 </details>
 
@@ -284,17 +284,17 @@ a
 
 a
 
-A.
+A. Point Anomalies
 
-B.
+B. Contextual Anomalies
 
-C.
+C. Collective Anomalies
 
-D. 
+D. Behavioral Anomalies
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  D
   </pre>
 </details>
 
@@ -302,7 +302,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
