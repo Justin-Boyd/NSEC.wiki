@@ -14,7 +14,16 @@
 
 ## Zero Trust vs DiD - Key Differences
 
-
+| Aspect | Defense in Depth (DiD) | Zero Trust |
+| :---         | :---         | :---         |
+| Primary Goal | Diverse defense strategy | Limited attack surface |
+| Focus | Multiple security layers | Continuous verification |
+| Trust Approach | Trust after entry | Verify trust before action |
+| Access Control | Broad application | Strict access control |
+| Monitoring | Limited behavior monitoring | Constant behavior check |
+| Segmentation | Segments for isolation | Emphasis on segments |
+| Response to Breach | Detection across layers | Focus on prevention |
+| Complexity | Can be complex due to many layers | complex due to careful checking |
 
 ## Consider the Real World Scenario
 
@@ -22,27 +31,27 @@
 
 ## Knowledge Check
 
-a
+What is the primary purpose of micr-segmentation in the context of zero trust?
 
-A.
+A. Centralizing network resources for easy access.
 
-B.
+B. Creating a single security layer to prevent all attacks.
 
-C.
+C. Dividing the network into segments to limit lateral movement.
 
-D. 
+D. Enhancing user authentication through biometric methods.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
-a
+Defense in Depth (DiD) relies on a single layer of security controls to prevent cyberthreats.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  False - DiD is a cybersecurity approach that involves deploying multiple layers of security to protect against various cyberthreats. Each layer provides a barrier against potential threats.
   </pre>
 </details>
 
@@ -90,27 +99,27 @@ a
 
 ## Knowledge Check
 
-a
+What does Base64 encoding use to represent data?
 
-A.
+A. 16 characters
 
-B.
+B. 32 characters
 
-C.
+C. 64 characters
 
-D. 
+D. 128 characters
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
-a
+Base64 encoding is a form of encryption that cannot be easily reversed by anyone who has access to the data.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  False - Base64 is not a form of encryption; it can be easily reversed by anyone with access to the data.
   </pre>
 </details>
 
@@ -154,27 +163,27 @@ a
 
 ## Knowledge Check
 
-a
+What is the primary function of "salt" in password security? (Select two answers)
 
-A.
+A. It adds a secret ingredient to the password.
 
-B.
+B. It transforms plaintext passwords into hash values.
 
-C.
+C. It prevents rainbow table attacks by introducing randomness.
 
-D. 
+D. It stores passwords securely in the database.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  A & C
   </pre>
 </details>
 
-a
+A rainbow table is a precomputed collection of hash values used to reverse-engineer hashed data to its original plaintext form.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
@@ -214,27 +223,27 @@ a
 
 ## Knowledge Check
 
-a
+How many keys are required for a symmetric encryption?
 
-A.
+A. One key
 
-B.
+B. Two keys
 
-C.
+C. One key and a secret
 
-D. 
+D. No keys
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  A
   </pre>
 </details>
 
-a
+Cryptanalysis involves deciphering encrypted messages and exploiting weaknesses in encryption schemes to gain unauthorized access.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
